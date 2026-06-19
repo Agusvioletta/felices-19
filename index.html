@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Felices 19</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section class="lock-screen" id="lockScreen" aria-label="Entrada con contraseña">
+      <div class="lock-card">
+        <p class="eyebrow" data-edit-id="lockEyebrow">Regalo privado</p>
+        <h1 data-edit-id="lockTitle">Antes de entrar...</h1>
+        <p data-edit-id="lockCopy">Escribí la fecha en la cual empezo todo. (pone los / )</p>
+        <form class="lock-form" id="lockForm">
+          <label for="passwordInput" data-edit-id="lockLabel">Contraseña</label>
+          <input
+            id="passwordInput"
+            type="password"
+            inputmode="numeric"
+            autocomplete="off"
+            placeholder="dd/mm/aaaa"
+          />
+          <button class="button" type="submit" data-edit-id="lockButton">Entrar</button>
+          <span class="lock-error" id="lockError" role="alert"></span>
+        </form>
+      </div>
+    </section>
+
+    <aside class="editor-panel" id="editorPanel" aria-label="Panel para editar textos">
+      <button class="editor-toggle" id="editToggle" type="button">Editar textos</button>
+      <div class="editor-box" id="editorBox" hidden>
+        <h2>Edición rápida</h2>
+        <div class="text-field-editor" id="textFieldEditor"></div>
+        <div class="song-link-editor">
+          <label>
+            Link Spotify 1
+            <input data-song-link="0" type="url" placeholder="https://open.spotify.com/..." />
+          </label>
+          <label>
+            Link Spotify 2
+            <input data-song-link="1" type="url" placeholder="https://open.spotify.com/..." />
+          </label>
+          <label>
+            Link Spotify 3
+            <input data-song-link="2" type="url" placeholder="https://open.spotify.com/..." />
+          </label>
+          <label>
+            Link Spotify 4
+            <input data-song-link="3" type="url" placeholder="https://open.spotify.com/..." />
+          </label>
+          <label>
+            Link Spotify 5
+            <input data-song-link="4" type="url" placeholder="https://open.spotify.com/..." />
+          </label>
+        </div>
+      </div>
+    </aside>
+
+    
+    <main id="giftPage">
+      <section class="hero" id="inicio">
+        <div class="hero__content">
+          <p class="eyebrow" data-edit-id="heroEyebrow">Para Antonia Vasquez Cerda</p>
+          <h1 data-edit-id="heroTitle">Felices 19</h1>
+          <p class="hero__copy" data-edit-id="heroCopy">
+            Seis años de historias, risas, audios que eran mas podcast, secretos, planes y
+            una amistad interminable &lt;3
+          </p>
+          <a class="button" href="#carta" data-edit-id="heroButton">Abrir regalo</a>
+        </div>
+      </section>
+
+      <section class="letter-section" id="carta">
+        <div class="section-heading">
+          <p class="eyebrow" data-edit-id="letterEyebrow">Carta</p>
+          <h2 data-edit-id="letterTitle">Hora de unas palabritas cursis</h2>
+        </div>
+        <article class="letter">
+          <p data-edit-id="letterP1">Antito</p>
+          <p data-edit-id="letterP2">
+            Hoy despues de 19 años, cumplis 19 y es re loco pensar en todo lo que vivimos juntas,
+            xq literalmente nos conocemos desde los 12 (aunque vos eras mala persona y me ignorabas),
+            crecimos juntas, aprendimos juntas, lloramos juntas, nos cagamos a piñas juntas, todo lo
+            malo y lo bueno pero siempre juntitas.
+          </p>
+          <p data-edit-id="letterP3">
+            Gracias por estar, por escucharme, por hacer más ligeros los días raros y por convertir
+            cualquier momento simple en algo que vale la pena recordar, como una gran jugada de
+            fortnite a la madrugada, ganando la partida con los robots gigantes o los jueguitos
+            randoms de celular cuando te quedabas todo el tiempo corriendo alrededor de una piedra
+            (JAJSAJASJ)
+          </p>
+          <p data-edit-id="letterP4">
+            Aunque pasaron cosas que nos distanciaron, seguimos aca y aca nos vamos a quedar por
+             muchos cumpleaños mas, porque MUUUUUY en el fondo, te quiero mucho. En sintesis por
+            muchos cumpleaños más, muchas canciones compartidas y muchas historias nuevas para que
+            le cuente a mis sobrinos cuando los retes por algo que seguramente vos hiciste.
+          </p>
+          <p class="signature" data-edit-id="letterSignature">Con todo mi odio, Agus</p>
+        </article>
+      </section>
+
+      <section class="music-section" id="canciones">
+        <div class="section-heading">
+          <p class="eyebrow" data-edit-id="musicEyebrow">Musiquitaaaaa</p>
+          <h2 data-edit-id="musicTitle">5 canciones que me recuerdan a vos</h2>
+        </div>
+
+        <div class="song-grid">
+          <a class="song-card song-card--sunset" data-song-card href="https://open.spotify.com/search/Kilometros%20Los%20Caligaris" target="_blank" rel="noreferrer">
+            <span class="song-card__cover">
+              <img src="tapas/kilometros.jpg" alt="Kilometros - Los Caligaris" />
+            </span>
+            <span class="song-card__meta">
+              <strong data-edit-id="songOneTitle">Kilometros</strong>
+              <small data-edit-id="songOneArtist">Los Caligaris</small>
+            </span>
+            <span class="song-card__play" data-edit-id="songOneButton">Escuchar</span>
+          </a>
+
+          <a class="song-card song-card--mint" data-song-card href="https://open.spotify.com/search/Nunca%20quise%20Intoxicados" target="_blank" rel="noreferrer">
+            <span class="song-card__cover">
+              <img src="tapas/nuncaquise.jpg" alt="Nunca quise - Intoxicados" />
+            </span>
+            <span class="song-card__meta">
+              <strong data-edit-id="songTwoTitle">Nunca quise</strong>
+              <small data-edit-id="songTwoArtist">Intoxicados</small>
+            </span>
+            <span class="song-card__play" data-edit-id="songTwoButton">Escuchar</span>
+          </a>
+
+          <a class="song-card song-card--violet" data-song-card href="https://open.spotify.com/search/No%20te%20apartes%20de%20mi%20Vicentico" target="_blank" rel="noreferrer">
+            <span class="song-card__cover">
+              <img src="tapas/noteapartes.jpg" alt="No te apartes de mi - Vicentico" />
+            </span>
+            <span class="song-card__meta">
+              <strong data-edit-id="songThreeTitle">No te apartes de mi</strong>
+              <small data-edit-id="songThreeArtist">Vicentico</small>
+            </span>
+            <span class="song-card__play" data-edit-id="songThreeButton">Escuchar</span>
+          </a>
+
+          <a class="song-card song-card--blue" data-song-card href="https://open.spotify.com/search/Creo%20en%20ti%20Reik" target="_blank" rel="noreferrer">
+            <span class="song-card__cover">
+              <img src="tapas/creoenti.jpg" alt="Creo en ti - Reik" />
+            </span>
+            <span class="song-card__meta">
+              <strong data-edit-id="songFourTitle">Creo en ti</strong>
+              <small data-edit-id="songFourArtist">Reik</small>
+            </span>
+            <span class="song-card__play" data-edit-id="songFourButton">Escuchar</span>
+          </a>
+
+          <a class="song-card song-card--rose" data-song-card href="https://open.spotify.com/search/Amigos%20Los%20enanitos%20verdes" target="_blank" rel="noreferrer">
+            <span class="song-card__cover">
+              <img src="tapas/amigos.jpg" alt="Amigos - Los enanitos verdes" />
+            </span>
+            <span class="song-card__meta">
+              <strong data-edit-id="songFiveTitle">Amigos</strong>
+              <small data-edit-id="songFiveArtist">Los enanitos verdes</small>
+            </span>
+            <span class="song-card__play" data-edit-id="songFiveButton">Escuchar</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="reasons-section" id="razones">
+        <div class="section-heading">
+          <p class="eyebrow" data-edit-id="reasonsEyebrow">Regalo extra</p>
+          <h2 data-edit-id="reasonsTitle">19 razones por las que sos especial (de la buena forma) (y de la otra tambien)</h2>
+        </div>
+
+        <div class="reason-board" aria-label="19 razones">
+          <button class="reason" type="button" data-edit-id="reason1">Tu forma de escuchar.</button>
+          <button class="reason" type="button" data-edit-id="reason2">Las risas contagiosas.</button>
+          <button class="reason" type="button" data-edit-id="reason3">Tu lealtad por siempre.</button>
+          <button class="reason" type="button" data-edit-id="reason4">Tu sabiduria.</button>
+          <button class="reason" type="button" data-edit-id="reason5">Tus consejos sinceros.</button>
+          <button class="reason" type="button" data-edit-id="reason6">Nuestros planes imposibles. (ya nos visitaremos) (ellas juran)</button>
+          <button class="reason" type="button" data-edit-id="reason7">Tu manera de cuidarme y a otros.</button>
+          <button class="reason" type="button" data-edit-id="reason8">Los recuerdos de estos 6 años juntas.</button>
+          <button class="reason" type="button" data-edit-id="reason9">Tu humor único.</button>
+          <button class="reason" type="button" data-edit-id="reason10">Tu fuerza y valentia.</button>
+          <button class="reason" type="button" data-edit-id="reason11">Tu determinación.</button>
+          <button class="reason" type="button" data-edit-id="reason12">Tu paciencia conmigo. (je)</button>
+          <button class="reason" type="button" data-edit-id="reason13">Cada palabra justo a tiempo.</button>
+          <button class="reason" type="button" data-edit-id="reason14">Tu brillo que jamas se apago.</button>
+          <button class="reason" type="button" data-edit-id="reason15">Las charlas que me salvaron muchas veces</button>
+          <button class="reason" type="button" data-edit-id="reason16">Tu forma de celebrar los logros de otros.</button>
+          <button class="reason" type="button" data-edit-id="reason17">Que siempre volvemos a encontrarnos aunque la vida nos pase por encima.</button>
+          <button class="reason" type="button" data-edit-id="reason18">Todo lo que aprendí con vos.</button>
+          <button class="reason" type="button" data-edit-id="reason19">Porque sos vos.</button>
+        </div>
+      </section>
+
+      <section class="voucher-section" id="vale">
+        <div class="voucher">
+          <p class="eyebrow" data-edit-id="voucherEyebrow">Ticket especial</p>
+          <h2 data-edit-id="voucherTitle">Ver Marvel</h2>
+          <p data-edit-id="voucherCopy">
+            Este vale incluye mirar lo que quieras de Marvel (mas que nada Wandavision) y a menos
+            que no este en casa, yo te tengo que decir si e ir a mirar inmediatamente. Canjeable
+            cuando quieras.
+          </p>
+          <button class="button button--dark" id="surpriseButton" type="button">
+            <span data-edit-id="surpriseButtonText">Activar sorpresa</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
